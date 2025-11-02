@@ -1,0 +1,36 @@
+{
+  "name": "smart-pilgrimage-crowd-management",
+  "version": "1.0.0",
+  "description": "AI-powered crowd management system for pilgrimage centers in Gujarat",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.6.3",
+    "@types/react": "^19.0.1",
+    "@types/node": "^22.9.0",
+    "@types/react-dom": "^19.0.1",
+    "tailwindcss": "^3.4.14",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20",
+    "recharts": "^2.14.1",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1",
+    "@types/leaflet": "^1.9.14",
+    "clsx": "^2.1.1",
+    "class-variance-authority": "^0.7.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MalavikaR2901/AI_Chatbot.git"
+  },
+  "keywords": ["crowd-management", "pilgrimage", "ai", "iot", "smart-city"],
+  "author": "",
+  "license": "ISC"
+}
